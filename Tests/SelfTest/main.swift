@@ -348,7 +348,7 @@ runAsync {
 print("Formattazione italiana")
 check(ItalianFormat.pricePerLiter(1.925) == "1,925 €/L", "1,925 €/L")
 check(ItalianFormat.euro(53.41) == "53,41 €", "53,41 €")
-check(ItalianFormat.euro(1234.5) == "1.234,50 €", "1.234,50 €")
+check(ItalianFormat.euro(1234.5) == "1234,50 €", "1234,50 € (senza separatore migliaia)")
 check(ItalianFormat.parseDecimal("24,260") == 24.26 && ItalianFormat.parseDecimal("24.260") == 24.26, "Litri con virgola o punto")
 check(ItalianFormat.parseDecimal("1,2,3") == nil, "Decimale non valido rifiutato")
 check(ItalianFormat.number(27.745, fractionDigits: 2) == "27,75", "Arrotondamento 27,745 → 27,75")

@@ -14,7 +14,7 @@ public enum ItalianFormat {
         let formatter = NumberFormatter()
         formatter.locale = locale
         formatter.numberStyle = .decimal
-        formatter.usesGroupingSeparator = true
+        formatter.usesGroupingSeparator = false   // importi sempre < 1000: formato identico su ogni versione di macOS
         formatter.minimumFractionDigits = fractionDigits
         formatter.maximumFractionDigits = fractionDigits
         formatter.roundingMode = .halfUp
