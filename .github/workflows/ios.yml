@@ -1,0 +1,51 @@
+# Compila e verifica Yaris Fuel per iPhone su un Mac di GitHub:
+# test del codice comune (macOS e simulatore iOS), progetto Xcode, avvio nel simulatore,
+# screenshot, riavvio, build arm64 per iPhone reale (non firmata).
+# I file verificati vengono salvati nel progetto con un commit "[skip ci]".
+name: Build Yaris Fuel iOS
+
+on:
+  push:
+    paths:
+      - "iOS/project.yml"
+      - "iOS/Sources/**"
+      - "iOS/Resources/**"
+      - "iOS/ci_build_ios.sh"
+      - "Sources/YarisFuelCore/**"
+      - "Sources/YarisFuelApp/FuelViewModel.swift"
+      - "Tests/SelfTest/**"
+      - ".github/workflows/ios.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Strumenti
+        run: brew install xcodegen
+      - name: Test, compilazione, simulatore e build per iPhone
+        run: bash iOS/ci_build_ios.sh 2>&1 | tee iOS/build-log.txt
+      - name: Salva progetto Xcode, app e rapporto nel repository
+        run: |
+          mv iOS/build-log.txt iOS/verification/
+          git config user.name "yaris-fuel-build"
+          git config user.email "yaris-fuel-build@users.noreply.github.com"
+          git add -f iOS/YarisFuel-iOS.xcodeproj iOS/build-output iOS/verification
+          git commit -m "iOS: progetto Xcode, app e verifica (run ${{ github.run_number }}) [skip ci]"
+          git push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: YarisFuel-iOS
+          path: |
+            iOS/build-log.txt
+            iOS/verification/
+            iOS/build-output/

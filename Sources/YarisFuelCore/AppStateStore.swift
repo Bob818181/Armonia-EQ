@@ -86,8 +86,15 @@ public final class AppStateStore {
 
     public static func defaultFileURL() -> URL {
         let fm = FileManager.default
+        #if os(macOS)
+        // macOS: ~/Library/Application Support
+        let fallbackHome = fm.homeDirectoryForCurrentUser
+        #else
+        // iOS: cartella "sandbox" dell'app (Library/Application Support dentro il contenitore dell'app)
+        let fallbackHome = URL(fileURLWithPath: NSHomeDirectory(), isDirectory: true)
+        #endif
         let base = fm.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
-            ?? fm.homeDirectoryForCurrentUser.appendingPathComponent("Library/Application Support")
+            ?? fallbackHome.appendingPathComponent("Library/Application Support")
         return base.appendingPathComponent("YarisFuel", isDirectory: true).appendingPathComponent("state.json")
     }
 

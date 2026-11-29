@@ -1,0 +1,51 @@
+# Definizione del progetto Xcode per iPhone (generato con XcodeGen: `xcodegen generate`).
+# Il progetto generato, YarisFuel-iOS.xcodeproj, è già incluso: basta aprirlo con Xcode.
+# Riutilizza DIRETTAMENTE i sorgenti comuni della versione Mac (nessuna copia):
+#   ../Sources/YarisFuelCore/*            motore di calcolo, calibrazione, MIMIT, errori, persistenza
+#   ../Sources/YarisFuelApp/FuelViewModel.swift   logica dell'app (aggiornamenti, impostazioni)
+name: YarisFuel-iOS
+options:
+  deploymentTarget:
+    iOS: "15.0"
+  developmentLanguage: it
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+targets:
+  YarisFuel:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: Sources
+        group: iOS
+      - path: Resources/Assets.xcassets
+        group: iOS
+      - path: ../Sources/YarisFuelCore
+        group: Comune (Mac + iPhone)
+      - path: ../Sources/YarisFuelApp/FuelViewModel.swift
+        group: Comune (Mac + iPhone)
+    settings:
+      base:
+        PRODUCT_NAME: YarisFuel
+        PRODUCT_BUNDLE_IDENTIFIER: local.yarisfuel.ios
+        INFOPLIST_FILE: Resources/Info.plist
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Firma automatica: in Xcode scegli il tuo "Personal Team" (account Apple gratuito).
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        ENABLE_PREVIEWS: NO
+        SUPPORTS_MACCATALYST: NO
+schemes:
+  YarisFuel:
+    build:
+      targets:
+        YarisFuel: all
+    run:
+      config: Debug
+    archive:
+      config: Release

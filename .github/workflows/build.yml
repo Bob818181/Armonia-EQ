@@ -6,12 +6,16 @@
 #    e anche come artifact scaricabile del run.
 name: Build Yaris Fuel
 
+# Si avvia solo per modifiche ai file specifici del Mac (o a mano da "Run workflow"):
+# il lavoro sulla versione iPhone non ricompila né sostituisce l'app Mac già verificata.
 on:
   push:
-    paths-ignore:
-      - "Yaris Fuel.app/**"
-      - "Yaris Fuel.dmg"
-      - "verification/**"
+    paths:
+      - "Sources/YarisFuelApp/**"
+      - "Resources/**"
+      - "build.sh"
+      - "make_dmg.sh"
+      - "verify_launch.sh"
   workflow_dispatch:
 
 permissions:
