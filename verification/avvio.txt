@@ -1,7 +1,7 @@
 Mac di verifica: macOS 15.7.9, CPU x86_64 (Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz)
 ==> Installazione dal DMG (come farebbe l'utente)
 ==> Primo avvio
-In esecuzione (PID 44875): /Applications/Yaris Fuel.app/Contents/MacOS/YarisFuel -YFInitialRange 45
+In esecuzione (PID 9321): /Applications/Yaris Fuel.app/Contents/MacOS/YarisFuel -YFInitialRange 45
 Architettura del processo: Mach-O 64-bit executable x86_64 / CPU x86_64
 Finestre aperte: Yaris Fuel
 Screenshot: avvio-1.png
@@ -17,7 +17,7 @@ Dati salvati dopo il primo avvio:
   },
   "lastPrice" : {
     "communicatedAt" : "2026-11-27T06:13:16Z",
-    "fetchedAt" : "2026-11-29T23:29:09Z",
+    "fetchedAt" : "2026-11-29T23:32:25Z",
     "pricePerLiter" : 1.925,
     "source" : "mimitOsservaprezzi",
     "stationAddress" : "VIA VITTORIO VENETO 35\/A - 39100 BOLZANO (BZ)",
