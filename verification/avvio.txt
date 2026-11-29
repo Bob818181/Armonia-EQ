@@ -1,0 +1,37 @@
+Mac di verifica: macOS 15.7.9, CPU x86_64 (Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz)
+==> Installazione dal DMG (come farebbe l'utente)
+==> Primo avvio
+In esecuzione (PID 44875): /Applications/Yaris Fuel.app/Contents/MacOS/YarisFuel -YFInitialRange 45
+Architettura del processo: Mach-O 64-bit executable x86_64 / CPU x86_64
+Finestre aperte: Yaris Fuel
+Screenshot: avvio-1.png
+Dati salvati dopo il primo avvio:
+{
+  "calibration" : {
+    "accumulatedLiters" : 49.63,
+    "accumulatedRangeKm" : 1016,
+    "calibratedAt" : "2026-11-28T11:00:00Z",
+    "consumptionLitersPer100Km" : 4.88484251968504,
+    "method" : "initialFillUps",
+    "referenceFullRangeKm" : 613
+  },
+  "lastPrice" : {
+    "communicatedAt" : "2026-11-27T06:13:16Z",
+    "fetchedAt" : "2026-11-29T23:29:09Z",
+    "pricePerLiter" : 1.925,
+    "source" : "mimitOsservaprezzi",
+    "stationAddress" : "VIA VITTORIO VENETO 35\/A - 39100 BOLZANO (BZ)",
+    "stationId" : 53409
+  },
+  "schemaVersion" : 1,
+  "update" : {
+    "refreshOnLaunch" : true,
+    "staleAfterHours" : 72,
+    "stationId" : 53409
+  }
+}==> Chiusura
+==> Riavvio (conservazione dei dati)
+Screenshot: avvio-2.png
+Calibrazione dopo il riavvio: consumo 4.88484 L/100 km, riferimento 613 km
+Ultimo prezzo salvato: 1.925 €/L (impianto 53409)
+OK: l'app installata dal DMG si avvia, resta in esecuzione, si chiude e si riavvia senza crash
