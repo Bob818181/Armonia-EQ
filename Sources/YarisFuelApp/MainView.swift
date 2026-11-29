@@ -26,6 +26,8 @@ struct MainView: View {
             .frame(maxWidth: .infinity)
         }
         .background(Theme.background)
+        // Finestra iniziale alta abbastanza da mostrare anche il costo senza scorrere.
+        .background(WindowSizer(size: NSSize(width: 500, height: 880)))
         .task {
             await model.onLaunch()
         }
