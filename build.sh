@@ -59,7 +59,7 @@ step "2/6 Compilazione ed esecuzione dei test"
 step "3/6 Compilazione dell'app"
 BINARIES=()
 for arch in "${ARCHS[@]}"; do
-  echo "Compilo per $arch…"
+  echo "Compilo per ${arch}…"
   "$SWIFTC" -O -whole-module-optimization -parse-as-library \
     -sdk "$SDK" -target "$arch-apple-macos$MIN_MACOS" \
     -module-name YarisFuel \
