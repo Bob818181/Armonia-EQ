@@ -1,0 +1,64 @@
+# Crea e verifica automaticamente "Yaris Fuel.app" e "Yaris Fuel.dmg" su un Mac Intel (x86_64) di GitHub.
+# 1. test + compilazione (destinazione macOS 12.0, x86_64) + controlli sul binario   → build.sh
+# 2. DMG con app + collegamento ad Applicazioni, montato e controllato                → make_dmg.sh
+# 3. installazione dal DMG, avvio reale, screenshot, chiusura e riavvio              → verify_launch.sh
+# 4. i file verificati vengono salvati nella cartella principale del progetto (commit "[skip ci]")
+#    e anche come artifact scaricabile del run.
+name: Build Yaris Fuel
+
+on:
+  push:
+    paths-ignore:
+      - "Yaris Fuel.app/**"
+      - "Yaris Fuel.dmg"
+      - "verification/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash   # = bash -eo pipefail: un errore ferma il run anche dentro '| tee'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verifica CPU Intel
+        run: |
+          uname -m; sw_vers; xcodebuild -version
+          test "$(uname -m)" = "x86_64"
+
+      - name: Test, compilazione e controlli di compatibilità
+        run: |
+          mkdir -p build-log
+          bash build.sh 2>&1 | tee build-log/build.txt
+
+      - name: Creazione e verifica del DMG
+        run: bash make_dmg.sh 2>&1 | tee build-log/dmg.txt
+
+      - name: Installazione dal DMG e avvio reale
+        run: bash verify_launch.sh 2>&1 | tee build-log/avvio.txt
+
+      - name: Salva app, DMG e rapporto di verifica nel progetto
+        run: |
+          rm -rf verification && mkdir verification
+          cp build-log/*.txt verification/
+          cp build/verification/* verification/ 2>/dev/null || true
+          git config user.name "yaris-fuel-build"
+          git config user.email "yaris-fuel-build@users.noreply.github.com"
+          git add -f "Yaris Fuel.app" "Yaris Fuel.dmg" verification
+          git commit -m "App e DMG verificati (run ${{ github.run_number }}) [skip ci]"
+          git push
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: YarisFuel
+          path: |
+            Yaris Fuel.dmg
+            build-log/
+            build/verification/
