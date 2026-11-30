@@ -25,7 +25,27 @@ Eseguite su un Mac di GitHub con Xcode 16.4 e simulatore iOS 26.2:
 - compilazione per iPhone reale (arm64, iOS 15.0 minimo);
 - progetto Xcode in formato 56 / "Xcode 14.0", quindi apribile con Xcode 14.2 su macOS Monterey.
 
-## Installazione sul tuo iPhone con account Apple gratuito
+## Installazione su iPhone 13 con iOS aggiornato (iOS 26/27) — metodo consigliato
+
+Xcode 14.2 (l'ultimo per macOS 12 Monterey) installa solo su iPhone fino a iOS 16: con un iPhone 13 aggiornato **non può essere usato**. Si usa quindi l'app già compilata e uno strumento che la firma con il tuo Apple ID gratuito.
+
+App già compilata (non firmata, arm64, iOS 15+):
+<https://github.com/Bob818181/Armonia-EQ/raw/yaris-fuel/iOS/build-output/YarisFuel-non-firmata.ipa>
+
+### Con Sideloadly (Mac o PC Windows)
+1. Scarica Sideloadly da <https://sideloadly.io>. Il sito non indica chiaramente la versione minima di macOS: se non si avvia su Monterey, usa un PC Windows o un Mac più recente.
+2. Collega l'iPhone con il cavo, sbloccalo e tocca **Autorizza** su "Vuoi autorizzare questo computer?".
+3. In Sideloadly: trascina `YarisFuel-non-firmata.ipa` nella finestra, inserisci il tuo **Apple ID** e premi **Start**. La password va solo ad Apple per creare il certificato gratuito; se hai l'autenticazione a due fattori ti chiede il codice.
+4. Sull'iPhone: **Impostazioni ▸ Generali ▸ VPN e gestione dispositivi** ▸ il tuo Apple ID ▸ **Autorizza**.
+5. **Impostazioni ▸ Privacy e sicurezza ▸ Modalità sviluppatore** ▸ attiva, riavvia l'iPhone e conferma.
+6. Apri **Yaris Fuel**.
+
+Con l'account gratuito l'app **scade dopo 7 giorni**: ripeti il punto 3 (i dati salvati restano). Sideloadly può farlo anche automaticamente via Wi-Fi se il computer è acceso.
+
+### Alternativa senza scadenza settimanale
+Con l'**Apple Developer Program (99 €/anno)** l'app si può distribuire a sé stessi tramite **TestFlight** (validità 90 giorni per build, rinnovabile) e il workflow GitHub può firmarla e caricarla automaticamente, senza bisogno di un Mac recente.
+
+## Installazione con Xcode (solo iPhone con iOS 15 o 16)
 
 ### Requisiti
 | | |
