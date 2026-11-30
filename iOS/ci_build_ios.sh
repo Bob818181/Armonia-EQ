@@ -22,7 +22,10 @@ xcrun swiftc -O -sdk "$(xcrun --sdk macosx --show-sdk-path)" -target "$(uname -m
 
 step "3/8 Generazione del progetto Xcode"
 xcodegen generate --spec project.yml
-grep -m1 "objectVersion" YarisFuel-iOS.xcodeproj/project.pbxproj
+OBJV="$(grep -m1 -o 'objectVersion = [0-9]*' YarisFuel-iOS.xcodeproj/project.pbxproj | grep -o '[0-9]*$')"
+echo "objectVersion del progetto: $OBJV (Xcode 14.2 apre fino a 56)"
+[ "$OBJV" -le 56 ] || fail "Il progetto richiede un Xcode più recente di 14.2 (objectVersion $OBJV)"
+grep -m1 "compatibilityVersion" YarisFuel-iOS.xcodeproj/project.pbxproj || true
 
 step "4/8 Simulatori"
 RUNTIME="$(xcrun simctl list runtimes -j | python3 -c "import json,sys;r=[x for x in json.load(sys.stdin)['runtimes'] if x['platform']=='iOS' and x['isAvailable']];print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")"

@@ -5,6 +5,9 @@
 #   ../Sources/YarisFuelApp/FuelViewModel.swift   logica dell'app (aggiornamenti, impostazioni)
 name: YarisFuel-iOS
 options:
+  # Formato del progetto apribile da Xcode 14.2 (l'ultimo Xcode per macOS 12 Monterey).
+  projectFormat: xcode14_0
+  xcodeVersion: "14.2"
   deploymentTarget:
     iOS: "15.0"
   developmentLanguage: it
