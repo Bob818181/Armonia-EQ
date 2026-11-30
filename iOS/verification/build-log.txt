@@ -19,11 +19,12 @@ Test superati: 109, falliti: 0
 ⚙️  Generating project...
 ⚙️  Writing project...
 Created project at /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/YarisFuel-iOS.xcodeproj
-	objectVersion = 77;
+objectVersion del progetto: 56 (Xcode 14.2 apre fino a 56)
+			compatibilityVersion = "Xcode 14.0";
 
 ==> 4/8 Simulatori
 Runtime: com.apple.CoreSimulator.SimRuntime.iOS-26-2
-Simulatori: com.apple.CoreSimulator.SimDeviceType.iPhone-17 (2F2652F5-DC8E-471D-90EA-E7D39A9BA450) / com.apple.CoreSimulator.SimDeviceType.iPhone-16e (BE39CA52-720D-4948-89C1-261FDE617469)
+Simulatori: com.apple.CoreSimulator.SimDeviceType.iPhone-17 (45BE125A-2DF9-4268-A7E4-4EC3030DDB15) / com.apple.CoreSimulator.SimDeviceType.iPhone-16e (697DCC2E-1C08-434E-82E6-86D4D9CC90C8)
 
 ==> 5/8 Test del codice comune DENTRO il simulatore iOS (runtime iOS reale)
 clang: warning: using sysroot for 'MacOSX' but targeting 'iPhone' [-Wincompatible-sysroot]
@@ -49,7 +50,7 @@ Dati salvati nel contenitore iOS:
   },
   "lastPrice" : {
     "communicatedAt" : "2026-11-27T06:13:16Z",
-    "fetchedAt" : "2026-11-30T00:00:26Z",
+    "fetchedAt" : "2026-11-30T00:15:56Z",
     "pricePerLiter" : 1.925,
     "source" : "mimitOsservaprezzi",
     "stationAddress" : "VIA VITTORIO VENETO 35\/A - 39100 BOLZANO (BZ)",
@@ -73,7 +74,7 @@ Architetture: arm64
 Versione iOS minima: 15.0
 Bundle ID: local.yarisfuel.ios
 total 528
-drwxr-xr-x   3 runner  staff      96 Nov 30 00:08 .
-drwxr-xr-x  11 runner  staff     352 Nov 29 23:53 ..
--rw-r--r--   1 runner  staff  268907 Nov 30 00:08 YarisFuel-non-firmata.ipa
+drwxr-xr-x   3 runner  staff      96 Nov 30 00:25 .
+drwxr-xr-x  11 runner  staff     352 Nov 30 00:10 ..
+-rw-r--r--   1 runner  staff  268907 Nov 30 00:25 YarisFuel-non-firmata.ipa
 OK: build iOS completata e verificata

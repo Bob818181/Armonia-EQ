@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -132,7 +132,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1600;
+				LastUpgradeCheck = 1420;
 				TargetAttributes = {
 					C166D71E41D55773D629C4CA = {
 						DevelopmentTeam = "";
@@ -141,6 +141,7 @@
 				};
 			};
 			buildConfigurationList = FD66C4D7C89ED50735206021 /* Build configuration list for PBXProject "YarisFuel-iOS" */;
+			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = it;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -149,7 +150,6 @@
 			);
 			mainGroup = 4DE44F426C50F4773DE01149;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 055246989A8B048633A0AB87 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";

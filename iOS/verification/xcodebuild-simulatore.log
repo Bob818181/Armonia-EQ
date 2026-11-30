@@ -1,13 +1,13 @@
 Command line invocation:
-    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project YarisFuel-iOS.xcodeproj -scheme YarisFuel -configuration Debug -sdk iphonesimulator -destination id=2F2652F5-DC8E-471D-90EA-E7D39A9BA450 -derivedDataPath /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim CODE_SIGNING_ALLOWED=NO build
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project YarisFuel-iOS.xcodeproj -scheme YarisFuel -configuration Debug -sdk iphonesimulator -destination id=45BE125A-2DF9-4268-A7E4-4EC3030DDB15 -derivedDataPath /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim CODE_SIGNING_ALLOWED=NO build
 
 Build settings from command line:
     CODE_SIGNING_ALLOWED = NO
     SDKROOT = iphonesimulator18.5
 
 --- xcodebuild: WARNING: Using the first of multiple matching destinations:
-{ platform:iOS Simulator, arch:arm64, id:2F2652F5-DC8E-471D-90EA-E7D39A9BA450, OS:26.2, name:YF iPhone }
-{ platform:iOS Simulator, arch:x86_64, id:2F2652F5-DC8E-471D-90EA-E7D39A9BA450, OS:26.2, name:YF iPhone }
+{ platform:iOS Simulator, arch:arm64, id:45BE125A-2DF9-4268-A7E4-4EC3030DDB15, OS:26.2, name:YF iPhone }
+{ platform:iOS Simulator, arch:x86_64, id:45BE125A-2DF9-4268-A7E4-4EC3030DDB15, OS:26.2, name:YF iPhone }
 ComputePackagePrebuildTargetDependencyGraph
 
 Prepare packages
@@ -37,19 +37,19 @@ ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/X
 
 ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
 
-Build description signature: 3619d446ad83a3509c49778a5b780e6e
-Build description path: /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/XCBuildData/3619d446ad83a3509c49778a5b780e6e.xcbuilddata
+Build description signature: 513b8b926e899b0db9165984d1df1dd2
+Build description path: /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/XCBuildData/513b8b926e899b0db9165984d1df1dd2.xcbuilddata
 ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/YarisFuel-iOS.xcodeproj
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
 
-CreateBuildDirectory /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products
-    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/YarisFuel-iOS.xcodeproj
-    builtin-create-build-directory /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products
-
 CreateBuildDirectory /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/YarisFuel-iOS.xcodeproj
     builtin-create-build-directory /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products
+    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/YarisFuel-iOS.xcodeproj
+    builtin-create-build-directory /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products
 
 WriteAuxiliaryFile /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel-iOS-e79f2c72f31bab25b0601d3cd5ec5ff9-VFS-iphonesimulator/all-product-headers.yaml
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/YarisFuel-iOS.xcodeproj
@@ -169,27 +169,6 @@ EmitSwiftModule normal arm64 (in target 'YarisFuel' from project 'YarisFuel-iOS'
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
     
 
-SwiftCompile normal arm64 Compiling\ IOSMainView.swift,\ IOSSettingsView.swift,\ IOSTheme.swift,\ ItalianFormat.swift,\ MimitPriceService.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSMainView.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSSettingsView.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSTheme.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/ItalianFormat.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/MimitPriceService.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
-SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSMainView.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
-    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSSettingsView.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
-    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSTheme.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
-    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/ItalianFormat.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
-    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
-    
-
-SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/MimitPriceService.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
-    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
-    
-
 SwiftCompile normal arm64 Compiling\ AppStateStore.swift,\ Calibration.swift,\ FuelEstimator.swift,\ FuelPrice.swift,\ FuelViewModel.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/AppStateStore.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/Calibration.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/FuelEstimator.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/FuelPrice.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelApp/FuelViewModel.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
 SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/AppStateStore.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
@@ -211,11 +190,33 @@ SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/Yaris
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
     
 
+SwiftCompile normal arm64 Compiling\ IOSMainView.swift,\ IOSSettingsView.swift,\ IOSTheme.swift,\ ItalianFormat.swift,\ MimitPriceService.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSMainView.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSSettingsView.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSTheme.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/ItalianFormat.swift /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/MimitPriceService.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
+
+SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSMainView.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
+    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSSettingsView.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
+    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Sources/IOSTheme.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
+    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/ItalianFormat.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
+    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
+    
+
+SwiftCompile normal arm64 /Users/runner/work/Armonia-EQ/Armonia-EQ/Sources/YarisFuelCore/MimitPriceService.swift (in target 'YarisFuel' from project 'YarisFuel-iOS')
+    cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
+    
+
 LinkAssetCatalog /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Resources/Assets.xcassets (in target 'YarisFuel' from project 'YarisFuel-iOS')
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
     builtin-linkAssetCatalog --thinned /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app --plist-output /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/assetcatalog_generated_info.plist
-note: Emplaced /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app/AppIcon60x60@2x.png (in target 'YarisFuel' from project 'YarisFuel-iOS')
 note: Emplaced /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app/Assets.car (in target 'YarisFuel' from project 'YarisFuel-iOS')
+note: Emplaced /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app/AppIcon60x60@2x.png (in target 'YarisFuel' from project 'YarisFuel-iOS')
 note: Emplaced /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app/AppIcon76x76@2x~ipad.png (in target 'YarisFuel' from project 'YarisFuel-iOS')
 
 SwiftDriverJobDiscovery normal arm64 Emitting module for YarisFuel (in target 'YarisFuel' from project 'YarisFuel-iOS')
@@ -292,8 +293,8 @@ Ld /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debu
 ExtractAppIntentsMetadata (in target 'YarisFuel' from project 'YarisFuel-iOS')
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name YarisFuel --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 15.0 --bundle-identifier local.yarisfuel.ios --output /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app --target-triple arm64-apple-ios15.0-simulator --binary-file /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app/YarisFuel --dependency-file /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/Objects-normal/arm64/YarisFuel_dependency_info.dat --stringsdata-file /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/Objects-normal/arm64/YarisFuel.SwiftFileList --metadata-file-list /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/YarisFuel.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/YarisFuel.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/Objects-normal/arm64/YarisFuel.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
-2026-11-29 23:59:41.591 appintentsmetadataprocessor[9165:30368] Starting appintentsmetadataprocessor export
-2026-11-29 23:59:41.603 appintentsmetadataprocessor[9165:30368] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+2026-11-30 00:15:25.596 appintentsmetadataprocessor[8585:29210] Starting appintentsmetadataprocessor export
+2026-11-30 00:15:25.610 appintentsmetadataprocessor[8585:29210] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
 
 CopySwiftLibs /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app (in target 'YarisFuel' from project 'YarisFuel-iOS')
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
@@ -303,8 +304,8 @@ Ignoring --strip-bitcode because --sign was not passed
 AppIntentsSSUTraining (in target 'YarisFuel' from project 'YarisFuel-iOS')
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
     /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app/Info.plist --temp-dir-path /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/ssu --bundle-id local.yarisfuel.ios --product-path /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app --extracted-metadata-path /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app/Metadata.appintents --metadata-file-list /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Intermediates.noindex/YarisFuel-iOS.build/Debug-iphonesimulator/YarisFuel.build/YarisFuel.DependencyMetadataFileList --archive-ssu-assets
-2026-11-29 23:59:41.740 appintentsnltrainingprocessor[9204:30453] Parsing options for appintentsnltrainingprocessor
-2026-11-29 23:59:41.741 appintentsnltrainingprocessor[9204:30453] No AppShortcuts found - Skipping.
+2026-11-30 00:15:25.686 appintentsnltrainingprocessor[8634:29316] Parsing options for appintentsnltrainingprocessor
+2026-11-30 00:15:25.688 appintentsnltrainingprocessor[8634:29316] No AppShortcuts found - Skipping.
 
 RegisterExecutionPolicyException /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/build/dd-sim/Build/Products/Debug-iphonesimulator/YarisFuel.app (in target 'YarisFuel' from project 'YarisFuel-iOS')
     cd /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS
