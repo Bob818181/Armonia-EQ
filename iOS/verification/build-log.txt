@@ -1,0 +1,79 @@
+
+==> 1/8 Ambiente
+ProductName:		macOS
+ProductVersion:		15.8.2
+BuildVersion:		24H232
+arm64
+Xcode 16.4
+Build version 16F6
+SDK iOS: 18.5
+Version: 2.48.0
+
+==> 2/8 Test del codice comune su macOS (stessi test della versione Mac)
+  ✓ Arrotondamento 27,745 → 27,75
+
+Test superati: 109, falliti: 0
+
+==> 3/8 Generazione del progetto Xcode
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/YarisFuel-iOS.xcodeproj
+	objectVersion = 77;
+
+==> 4/8 Simulatori
+Runtime: com.apple.CoreSimulator.SimRuntime.iOS-26-2
+Simulatori: com.apple.CoreSimulator.SimDeviceType.iPhone-17 (2F2652F5-DC8E-471D-90EA-E7D39A9BA450) / com.apple.CoreSimulator.SimDeviceType.iPhone-16e (BE39CA52-720D-4948-89C1-261FDE617469)
+
+==> 5/8 Test del codice comune DENTRO il simulatore iOS (runtime iOS reale)
+clang: warning: using sysroot for 'MacOSX' but targeting 'iPhone' [-Wincompatible-sysroot]
+  ✓ Arrotondamento 27,745 → 27,75
+
+Test superati: 109, falliti: 0
+
+==> 6/8 Compilazione app per simulatore
+/Users/runner/work/Armonia-EQ/Armonia-EQ/iOS/Resources/Assets.xcassets: warning: Could not get trait set for device iPhone18,3 with version 26.2
+** BUILD SUCCEEDED (simulatore) **
+
+==> 7/8 Avvio reale nel simulatore, screenshot, riavvio
+Screenshot: iphone-avvio-1.png
+Dati salvati nel contenitore iOS:
+{
+  "calibration" : {
+    "accumulatedLiters" : 49.63,
+    "accumulatedRangeKm" : 1016,
+    "calibratedAt" : "2026-11-28T11:00:00Z",
+    "consumptionLitersPer100Km" : 4.88484251968504,
+    "method" : "initialFillUps",
+    "referenceFullRangeKm" : 613
+  },
+  "lastPrice" : {
+    "communicatedAt" : "2026-11-27T06:13:16Z",
+    "fetchedAt" : "2026-11-30T00:00:26Z",
+    "pricePerLiter" : 1.925,
+    "source" : "mimitOsservaprezzi",
+    "stationAddress" : "VIA VITTORIO VENETO 35\/A - 39100 BOLZANO (BZ)",
+    "stationId" : 53409
+  },
+  "schemaVersion" : 1,
+  "update" : {
+    "refreshOnLaunch" : true,
+    "staleAfterHours" : 72,
+    "stationId" : 53409
+  }
+}Screenshot: iphone-avvio-2-riavvio.png
+Dopo il riavvio: consumo 4.88484 L/100 km, riferimento 613 km, prezzo 1.925
+Screenshot: iphone-modalita-scura.png
+Screenshot: iphone-piccolo.png
+OK: app avviata, in esecuzione, riavviata con dati conservati, nessun crash
+
+==> 8/8 Compilazione per iPhone reale (arm64, non firmata)
+** BUILD SUCCEEDED (iPhone) **
+Architetture: arm64
+Versione iOS minima: 15.0
+Bundle ID: local.yarisfuel.ios
+total 528
+drwxr-xr-x   3 runner  staff      96 Nov 30 00:08 .
+drwxr-xr-x  11 runner  staff     352 Nov 29 23:53 ..
+-rw-r--r--   1 runner  staff  268907 Nov 30 00:08 YarisFuel-non-firmata.ipa
+OK: build iOS completata e verificata

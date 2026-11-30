@@ -1,0 +1,122 @@
+Calibrazione iniziale
+  ✓ Rifornimento 1: 24,260 / 500 × 100 = 4,852 L/100 km
+  ✓ Rifornimento 2: 25,370 / 516 × 100 ≈ 4,917 L/100 km
+  ✓ Rifornimento 2 mostrato come 4,917
+  ✓ Media ponderata (24,260 + 25,370) / (500 + 516) × 100
+  ✓ Consumo mostrato: 4,885 L/100 km
+  ✓ Autonomia di riferimento iniziale: 613 km
+  ✓ Calibrazione iniziale valida
+Calcolo litri e costo (prezzo 1,925 €/L)
+  ✓ 45 km: stima disponibile
+  ✓ 45 km: km da recuperare = 568
+  ✓ 45 km: litri esatti corretti
+  ✓ 45 km: 27,75 L
+  ✓ 45 km: 53,41 €
+  ✓ 45 km: testo litri '27,75 L'
+  ✓ 45 km: testo costo '53,41 €'
+  ✓ 45 km: entro i 36 L del serbatoio
+  ✓ 97 km: stima disponibile
+  ✓ 97 km: km da recuperare = 516
+  ✓ 97 km: litri esatti corretti
+  ✓ 97 km: 25,21 L
+  ✓ 97 km: 48,52 €
+  ✓ 97 km: testo litri '25,21 L'
+  ✓ 97 km: testo costo '48,52 €'
+  ✓ 97 km: entro i 36 L del serbatoio
+  ✓ 130 km: stima disponibile
+  ✓ 130 km: km da recuperare = 483
+  ✓ 130 km: litri esatti corretti
+  ✓ 130 km: 23,59 L
+  ✓ 130 km: 45,42 €
+  ✓ 130 km: testo litri '23,59 L'
+  ✓ 130 km: testo costo '45,42 €'
+  ✓ 130 km: entro i 36 L del serbatoio
+  ✓ 200 km: stima disponibile
+  ✓ 200 km: km da recuperare = 413
+  ✓ 200 km: litri esatti corretti
+  ✓ 200 km: 20,17 L
+  ✓ 200 km: 38,84 €
+  ✓ 200 km: testo litri '20,17 L'
+  ✓ 200 km: testo costo '38,84 €'
+  ✓ 200 km: entro i 36 L del serbatoio
+Prezzo benzina modificato
+  ✓ 45 km a 1,999 €/L: litri invariati (27,75 L)
+  ✓ 45 km a 1,999 €/L: 55,46 €
+  ✓ Prezzo usato nel calcolo = 1,999
+  ✓ Senza prezzo: litri mostrati, costo assente (mai inventato)
+Validazione autonomia
+  ✓ Campo vuoto → in attesa
+  ✓ Solo spazi → in attesa
+  ✓ 'abc' rifiutato
+  ✓ '-5' rifiutato
+  ✓ '45,5' rifiutato
+  ✓ '45.5' rifiutato
+  ✓ '4 5' rifiutato
+  ✓ '1e3' rifiutato
+  ✓ '١٢' rifiutato
+  ✓ 650 km > 613 → stima non applicabile
+  ✓ 613 km = pieno → 0,00 €
+  ✓ 0 km → 29,94 L
+  ✓ ' 45 ' con spazi accettato
+Ricalibrazione
+  ✓ Nuovo pieno: media ponderata aggiornata (4,859)
+  ✓ Nuovo riferimento: 620 km
+  ✓ Metodo: ricalibrazione
+  ✓ Autonomia dopo < prima → rifiutato
+  ✓ 60 L (> serbatoio) → rifiutato
+  ✓ Consumo implausibile (0,4 L/100) → rifiutato
+  ✓ Modifica manuale applicata
+  ✓ Modifica manuale: peso in km conservato
+  ✓ Consumo 0,5 → rifiutato
+  ✓ Riferimento 50 km → rifiutato
+Persistenza (simulazione riavvio)
+  ✓ Primo avvio: calibrazione iniziale, nessun avviso
+  ✓ Riavvio: nessun avviso
+  ✓ Riavvio: calibrazione conservata
+  ✓ Riavvio: riferimento 615 km conservato
+  ✓ Riavvio: ultimo prezzo ENI conservato
+  ✓ Riavvio: ID stazione conservato
+  ✓ Prezzo precedente memorizzato
+  ✓ File danneggiato: ripristino con avviso
+  ✓ Calibrazione mancante: ripristino con avviso
+Stato del prezzo
+  ✓ Nessun prezzo → non disponibile
+  ✓ Prezzo recente → aggiornato
+  ✓ Aggiornamento fallito → NON aggiornato
+  ✓ Comunicato 100 h fa → vecchio
+Parsing MIMIT (risposta reale del 29/11/2026)
+  ✓ Benzina SELF = 1,925 (non il servito 2,145)
+  ✓ Data comunicazione del self letta correttamente
+  ✓ ID e fonte corretti
+  ✓ Identità: indirizzo e bandiera riconosciuti
+  ✓ Identità: varianti di scrittura
+  ✓ Identità: altra stazione ENI rifiutata
+  ✓ Identità: civico 350 ≠ 35
+  ✓ Identità: altra città rifiutata
+  ✓ Identità: altra bandiera rifiutata
+  ✓ Data con fuso orario
+  ✓ Solo servito → errore 'self mancante'
+Parsing open data CSV
+  ✓ CSV (separatore |): Benzina self 1,925
+  ✓ CSV (separatore |): data letta
+  ✓ CSV (separatore ;): Benzina self 1,925
+  ✓ CSV (separatore ;): data letta
+  ✓ CSV: stazione assente → errore
+Rete assente / errori MIMIT (client simulato)
+  ✓ Offline → errore 'Nessuna connessione'
+  ✓ Offline: ultimo prezzo salvato ancora disponibile
+  ✓ Offline: prezzo segnalato come NON aggiornato
+  ✓ Online: prezzo 1,925 dalla fonte primaria
+  ✓ Server primario giù → open data MIMIT (1,925)
+  ✓ Stazione diversa → prezzo scartato
+  ✓ ID cambiato → stazione ritrovata (nuovo ID 70001)
+  ✓ Prezzo 19,25 → scartato
+Formattazione italiana
+  ✓ 1,925 €/L
+  ✓ 53,41 €
+  ✓ 1234,50 € (senza separatore migliaia)
+  ✓ Litri con virgola o punto
+  ✓ Decimale non valido rifiutato
+  ✓ Arrotondamento 27,745 → 27,75
+
+Test superati: 109, falliti: 0
